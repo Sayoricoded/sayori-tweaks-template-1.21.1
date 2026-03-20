@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "sayori-tweaks",
+	"version": "${version}",
+	"name": "Sayori Tweaks",
+	"description": "Block properties, loot tables, item values, a lot of stuff tweaked because I want",
+	"authors": [
+		"SayoriCoded"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/sayori-tweaks/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.sayorinovella.SayoriTweaks"
+		],
+		"fabric-datagen": [
+			"net.sayorinovella.SayoriTweaksDataGenerator"
+		],
+		"client": [
+			"net.sayorinovella.SayoriTweaksClient"
+		]
+	},
+	"mixins": [
+		"sayori-tweaks.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
